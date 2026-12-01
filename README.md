@@ -1,4 +1,4 @@
-# bistable-auxetic-surface-structures
+# Bistable Auxetic Surface Structures
 
 Bistable auxetic surface structures (BASS) is a free and open source application
 for the generation of the fabrication patterns of morphing structures. BASS allows
@@ -16,19 +16,22 @@ interface, [https://www.rhino3d.com/](https://www.rhino3d.com/)) to generate the
 cut pattern for user supplied input geometries. It has a number of pre-programmed
 surfaces for demonstration and fabrication.
 
-# Dependencies
+## Dependencies
 
 Boundary first flattening is necessary to pre-process custom input geometries by
 computing their conformal map: [https://geometrycollective.github.io/boundary-first-flattening/](https://geometrycollective.github.io/boundary-first-flattening/)
 
-# Authors
+## Authors
 
-[Tian Chen](https://aim.me.uh.edu/)<br/>
-[Julian Panetta](https://julianpanetta.com/)<br/>
-[Max Schaubelt]<br/>
+[Tian Chen](https://aim.me.uh.edu/)
+
+[Julian Panetta](https://julianpanetta.com/)
+
+[Max Schaubelt]
+
 [Mark Pauly](https://gcm.epfl.ch/)
 
-# Citation
+## Citation
 
 The algorithm is described in the paper (see .bib file in the repo):
 
